@@ -1,0 +1,15 @@
+PASS entries=1 requests=5949 hits=690 PTE_reads=8081 page_faults=4231 access_faults=6
+reuse_requests=256 reuse_hits=0 reuse_reads=512
+generic_cells=702
+PASS entries=3 requests=5951 hits=690 PTE_reads=8085 page_faults=4231 access_faults=6
+reuse_requests=256 reuse_hits=0 reuse_reads=512
+generic_cells=1044
+PASS entries=4 requests=5952 hits=690 PTE_reads=8087 page_faults=4231 access_faults=6
+reuse_requests=256 reuse_hits=0 reuse_reads=512
+generic_cells=1204
+PASS entries=8 requests=5956 hits=938 PTE_reads=7599 page_faults=4231 access_faults=6
+reuse_requests=256 reuse_hits=248 reuse_reads=16
+generic_cells=1870
+PASS entries=16 requests=5964 hits=938 PTE_reads=7615 page_faults=4231 access_faults=6
+reuse_requests=256 reuse_hits=248 reuse_reads=16
+generic_cells=3166

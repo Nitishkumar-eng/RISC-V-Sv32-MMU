@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="395" viewBox="0 0 918 395">
+<title>Sv32 two reads, translation hit and permission fault</title>
+<rect width="918" height="395" rx="14" fill="#10283e"/>
+<text x="20" y="33" font-family="monospace" font-size="18" fill="#88e4d4">Sv32  /  RISING EDGE SAMPLES</text>
+<rect x="143" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="201" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="259" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="317" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="375" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="433" y="50" width="57" height="295" fill="#1f405c"/>
+<rect x="491" y="50" width="57" height="295" fill="#145052"/>
+<rect x="549" y="50" width="57" height="295" fill="#145052"/>
+<rect x="607" y="50" width="57" height="295" fill="#145052"/>
+<rect x="665" y="50" width="57" height="295" fill="#493344"/>
+<rect x="723" y="50" width="57" height="295" fill="#493344"/>
+<rect x="781" y="50" width="57" height="295" fill="#493344"/>
+<rect x="839" y="50" width="57" height="295" fill="#493344"/>
+<text x="16" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">cycle</text>
+<text x="163" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">2</text>
+<text x="221" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">3</text>
+<text x="279" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">4</text>
+<text x="337" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">5</text>
+<text x="395" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">6</text>
+<text x="453" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">7</text>
+<text x="511" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">8</text>
+<text x="569" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">9</text>
+<text x="627" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">10</text>
+<text x="685" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">11</text>
+<text x="743" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">12</text>
+<text x="801" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">13</text>
+<text x="859" y="74" font-family="monospace" font-size="15" fill="#e7f1fa">14</text>
+<text x="16" y="106" font-family="monospace" font-size="15" fill="#e7f1fa">req_valid</text>
+<path d="M143 91 V91 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 91 V91 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 91 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 107 V91 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 91 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 107 V91 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 91 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 107 V107 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="138" font-family="monospace" font-size="15" fill="#e7f1fa">flush</text>
+<path d="M143 123 V123 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 123 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 139 V139 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="170" font-family="monospace" font-size="15" fill="#e7f1fa">pte_valid</text>
+<path d="M143 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 171 V155 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 155 V155 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 155 V155 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 155 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 171 V171 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="202" font-family="monospace" font-size="15" fill="#e7f1fa">pte_ready</text>
+<path d="M143 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 203 V187 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 187 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 203 V187 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 187 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 203 V203 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="234" font-family="monospace" font-size="15" fill="#e7f1fa">resp_valid</text>
+<path d="M143 235 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 235 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 235 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 235 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 235 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 235 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 219 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 235 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 219 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 219 V235 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 235 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 219 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 219 V219 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="266" font-family="monospace" font-size="15" fill="#e7f1fa">resp_ready</text>
+<path d="M143 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M201 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M259 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M317 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M375 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M433 267 V251 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M491 251 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M549 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M607 267 V251 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M665 251 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M723 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M781 267 V267 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<path d="M839 267 V251 h58" fill="none" stroke="#92e7d7" stroke-width="2"/>
+<text x="16" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">hit</text>
+<text x="163" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="221" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="279" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="337" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="395" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="453" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">0</text>
+<text x="511" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="569" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">1</text>
+<text x="627" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">1</text>
+<text x="685" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="743" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">1</text>
+<text x="801" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">1</text>
+<text x="859" y="298" font-family="monospace" font-size="15" fill="#e7f1fa">1</text>
+<text x="16" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">cause</text>
+<text x="163" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="221" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="279" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="337" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="395" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="453" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">0</text>
+<text x="511" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="569" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">0</text>
+<text x="627" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">0</text>
+<text x="685" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">–</text>
+<text x="743" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">13</text>
+<text x="801" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">13</text>
+<text x="859" y="330" font-family="monospace" font-size="15" fill="#e7f1fa">13</text>
+<text x="150" y="375" font-family="monospace" font-size="15" fill="#e7f1fa">Flush + two-level walk</text>
+<text x="506" y="375" font-family="monospace" font-size="15" fill="#e7f1fa">TLB hit</text>
+<text x="685" y="375" font-family="monospace" font-size="15" fill="#ffc1ac">Load page fault</text>
+</svg>

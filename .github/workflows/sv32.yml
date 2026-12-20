@@ -1,0 +1,25 @@
+name: Sv32 MMU
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - run: apt-get update && apt-get install -y git python3 make iverilog yosys=0.52-2
+      - uses: actions/checkout@v4
+      - run: |
+          if [ -f mmu/rtl/sv32_mmu.sv ]; then cd mmu; fi
+          make check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sv32-results
+          path: |
+            **/build/mmu.vcd
+            **/build/sim*.log
+            **/build/synth*.log
+            **/build/results.txt
+            **/build/sample.csv
+            **/build/wave.svg
